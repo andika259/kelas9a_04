@@ -1,39 +1,45 @@
-body{
+* {
+    box-sizing: border-box;
+}
+body {
     margin: 0;
-    padding:0;
     font-family: Arial, sans-serif;
 }
-
-nav.navbar ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    background: navy;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    display: flex;
-    z-index: 1000;
+.header {
+    background-color: yellowgreen;
+    color: #fff;
+    padding: 2px;
+    text-align: center;
 }
 
-nav.navbar li a {
+.topnav {
+    overflow: hidden;
+    background-color: green;
+    color: powderblue;
+}
+.topnav a {
+    float: left;
     display: block;
-    color: white;
+    color: powderblue;
+    text-align: center;
     padding: 14px 16px;
     text-decoration: none;
 }
 
-nav.navbar li a:hover {
-    background: lime;
-    color: black;
+.topnav a:hover {
+    background-color: palevioletred;
+    color: blanchedalmond;
 }
 
-nav.navbar li a.active {
-    background: #3fe1bd;
-    color: black;
+.column {
+    float: left;
+    width: 33.33%;
+    padding: 15px;
+    text-align: justify;
 }
 
-.wadah-utama {
-    margin-top: 60px;
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
 }
